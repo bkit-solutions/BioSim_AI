@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <!-- LOGO AS FAVICON -->
+    <link rel="icon" href="%PUBLIC_URL%/mrips_logo.png" />
+
+    <!-- RESPONSIVE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- THEME COLOR -->
+    <meta name="theme-color" content="#0A2540" />
+
+    <!-- SEO DESCRIPTION -->
+    <meta
+      name="description"
+      content="MRIPS_BioSim - Advanced Biomedical Simulation Platform for Interactive Learning and Visualization"
+    />
+
+    <!-- APPLE TOUCH ICON -->
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/mrips_logo.png" />
+
+    <!-- MANIFEST -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <!-- GOOGLE FONT (Professional UI Font) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- OPTIONAL: PRELOAD LOGO -->
+    <link rel="preload" href="%PUBLIC_URL%/mrips_logo.png" as="image">
+
+    <!-- TITLE -->
+    <title>MRIPS_BioSim AI</title>
+
+    <!-- BASE STYLING (Prevents white flash, improves UX) -->
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        background-color: #0A2540;
+        color: #ffffff;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      #root {
+        min-height: 100vh;
+      }
+
+      /* Loading screen (optional but professional) */
+      .initial-loader {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        flex-direction: column;
+        background: linear-gradient(135deg, #0A2540, #0F3D66);
+      }
+
+      .initial-loader img {
+        width: 80px;
+        margin-bottom: 20px;
+      }
+
+      .initial-loader h1 {
+        font-size: 22px;
+        font-weight: 500;
+        opacity: 0.9;
+      }
+    </style>
+
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run MRIPS_BioSim.</noscript>
+
+    <div id="root">
+      <!-- Initial loader while React loads -->
+      <div class="initial-loader">
+        <img src="%PUBLIC_URL%/mrips_logo.png" alt="MRIPS_BioSim Logo" />
+        <h1>Loading MRIPS_BioSim...</h1>
+      </div>
+    </div>
+
+  </body>
+</html>
